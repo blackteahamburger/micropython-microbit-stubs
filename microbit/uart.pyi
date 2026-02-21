@@ -1,0 +1,19 @@
+from _helpers import WriteableBuffer
+from microbit import MicroBitDigitalPin
+
+ODD: int
+EVEN: int
+
+def init(
+    baudrate: int = 9600,
+    bits: int = 8,
+    parity: int | None = None,
+    stop: int = 1,
+    tx: MicroBitDigitalPin | None = None,
+    rx: MicroBitDigitalPin | None = None,
+) -> None: ...
+def any() -> bool: ...
+def read(nbytes: int | None = None) -> bytes | None: ...
+def readinto(buf: WriteableBuffer, nbytes: int | None = None) -> int | None: ...
+def readline() -> bytes | None: ...
+def write(buf: bytes | str) -> int | None: ...
